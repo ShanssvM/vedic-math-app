@@ -164,14 +164,24 @@ export default function Results() {
                       </p>
                       <p className="text-xs text-muted-foreground">Score</p>
                     </div>
-                    <Button 
-                      onClick={() => setLocation(`/quiz/${sutra.id}`)}
-                      variant="secondary"
-                      size="sm"
-                      data-testid={`button-retake-${sutra.id}`}
-                    >
-                      {score ? "Retake" : "Start"}
-                    </Button>
+                    <div className="flex items-center space-x-2">
+                      <Button 
+                        onClick={() => setLocation(`/lesson/${sutra.id}`)}
+                        variant="outline"
+                        size="sm"
+                        data-testid={`button-review-${sutra.id}`}
+                      >
+                        Review
+                      </Button>
+                      <Button 
+                        onClick={() => setLocation(`/quiz/${sutra.id}`)}
+                        variant="secondary"
+                        size="sm"
+                        data-testid={`button-retake-${sutra.id}`}
+                      >
+                        {score ? "Retake" : "Start"}
+                      </Button>
+                    </div>
                   </div>
                 </div>
                 

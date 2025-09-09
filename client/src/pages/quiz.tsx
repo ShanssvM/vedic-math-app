@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Form, FormControl, FormField, FormItem, FormMessage } from "@/components/ui/form";
-import { ArrowLeft, Clock, CheckCircle } from "lucide-react";
+import { ArrowLeft, Clock, CheckCircle, BookOpen } from "lucide-react";
 import { useLocation, useParams } from "wouter";
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { authApi, invalidateAuthQueries } from "@/lib/auth";
@@ -126,15 +126,26 @@ export default function Quiz() {
       <Card className="mb-6">
         <CardContent className="p-6">
           <div className="flex items-center justify-between mb-4">
-            <Button
-              variant="ghost"
-              onClick={() => setLocation("/lessons")}
-              className="text-muted-foreground hover:text-foreground flex items-center"
-              data-testid="button-back-to-lessons"
-            >
-              <ArrowLeft className="mr-2" size={16} />
-              Back to Lessons
-            </Button>
+            <div className="flex items-center space-x-2">
+              <Button
+                variant="ghost"
+                onClick={() => setLocation("/lessons")}
+                className="text-muted-foreground hover:text-foreground flex items-center"
+                data-testid="button-back-to-lessons"
+              >
+                <ArrowLeft className="mr-2" size={16} />
+                Back to Lessons
+              </Button>
+              <Button
+                variant="ghost"
+                onClick={() => setLocation(`/lesson/${params.sutraId}`)}
+                className="text-muted-foreground hover:text-foreground flex items-center"
+                data-testid="button-review-lesson"
+              >
+                <BookOpen className="mr-2" size={16} />
+                Review Lesson
+              </Button>
+            </div>
             <div className="flex items-center space-x-2 text-sm text-muted-foreground">
               <Clock size={16} />
               <span>No time limit</span>
