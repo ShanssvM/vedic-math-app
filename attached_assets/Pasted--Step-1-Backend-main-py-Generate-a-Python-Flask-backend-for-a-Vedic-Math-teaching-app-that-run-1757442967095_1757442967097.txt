@@ -1,0 +1,79 @@
+🟢 Step 1 — Backend (main.py)
+Generate a Python Flask backend for a Vedic Math teaching app that runs on the free Replit tier.
+
+Requirements:
+- Use Flask
+- Use `from replit import db` for storage
+- Use `flask_bcrypt` for password hashing
+- Store users as db["user:username"] with fields: password, scores
+- Support user registration, login, logout
+- Store 3 Sutras in a lessons dictionary:
+   1. Ekadhikena Purvena
+   2. Nikhilam Navatashcaramam
+   3. Urdhva-Tiryak
+- Each Sutra should have 1–3 quiz questions stored in a dictionary
+- Routes:
+   /register (GET/POST)
+   /login (GET/POST)
+   /logout
+   /lessons (list sutras with links to quiz)
+   /quiz/<sutra> (render quiz, accept POST for answers)
+   /results (show user scores)
+   / (redirect to login or lessons if logged in)
+- Use Flask session for login state
+- End with `app.run(host="0.0.0.0", port=8080)`
+
+🟢 Step 2 — Home Page (index.html)
+Generate index.html template for the Vedic Math app.
+Requirements:
+- If user is not logged in, show welcome text and links to login/register
+- If user is logged in, redirect to lessons
+- Simple clean HTML
+
+🟢 Step 3 — Login Page (login.html)
+Generate login.html template for the Vedic Math app.
+Requirements:
+- Title: "Login to Vedic Math"
+- Form with username and password fields
+- Submit button
+- Link to registration page
+
+🟢 Step 4 — Registration Page (register.html)
+Generate register.html template for the Vedic Math app.
+Requirements:
+- Title: "Register for Vedic Math"
+- Form with username and password
+- Submit button
+- Link to login page
+
+🟢 Step 5 — Lessons Page (lesson.html)
+Generate lesson.html template for the Vedic Math app.
+Requirements:
+- Show a welcome message with the logged-in username
+- Display the 3 Sutras with their short description
+- Each Sutra should have a "Take Quiz" button linking to /quiz/<sutra>
+- Include a logout link
+
+🟢 Step 6 — Quiz Page (quiz.html)
+Generate quiz.html template for the Vedic Math app.
+Requirements:
+- Display Sutra name at the top
+- Show all questions in a form
+- Each question has a text input for answer
+- Submit button posts to /quiz/<sutra>
+
+🟢 Step 7 — Results Page (results.html)
+Generate results.html template for the Vedic Math app.
+Requirements:
+- Display logged-in user’s scores for each Sutra
+- Show a summary (e.g., "You got X out of Y correct")
+- Link back to lessons page
+- Logout link
+
+🟢 Step 8 — Styling (style.css)
+Generate style.css for the Vedic Math app.
+Requirements:
+- Clean, minimal design
+- Centered container
+- Simple form styling (labels, inputs, buttons)
+- Use light background and readable font
