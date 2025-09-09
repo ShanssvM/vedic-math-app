@@ -9,6 +9,7 @@ import Welcome from "@/pages/welcome";
 import Login from "@/pages/login";
 import Register from "@/pages/register";
 import Lessons from "@/pages/lessons";
+import LessonDetail from "@/pages/lesson-detail";
 import Quiz from "@/pages/quiz";
 import Results from "@/pages/results";
 
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/login" component={Login} />
       <Route path="/register" component={Register} />
       <Route path="/lessons" component={Lessons} />
+      <Route path="/lesson/:sutraId" component={LessonDetail} />
       <Route path="/quiz/:sutraId" component={Quiz} />
       <Route path="/results" component={Results} />
       <Route component={NotFound} />

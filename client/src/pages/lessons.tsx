@@ -115,12 +115,12 @@ export default function Lessons() {
                     <span>{sutra.questions.length} questions</span>
                   </div>
                   <Button 
-                    onClick={() => setLocation(`/quiz/${sutra.id}`)}
+                    onClick={() => setLocation(`/lesson/${sutra.id}`)}
                     className={`${getSutraButtonBg(index)} ${getSutraButtonText(index)} flex items-center`}
-                    data-testid={`button-quiz-${sutra.id}`}
+                    data-testid={`button-learn-${sutra.id}`}
                   >
                     <BookOpen className="mr-2" size={16} />
-                    Take Quiz
+                    Learn & Quiz
                   </Button>
                 </div>
               </CardContent>
